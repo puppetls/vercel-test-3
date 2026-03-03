@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DetergentWise — Laundry Detergents Information</title>
+  <meta name="description" content="Search detergents and ingredients. Learn what’s inside, what to avoid, and how to choose safer cleaning products." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Main header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#" aria-label="DetergentWise home">
+        <span class="brand__mark" aria-hidden="true">
+          <!-- simple swirl mark -->
+          <svg width="28" height="28" viewBox="0 0 24 24">
+            <path d="M12 2c5.5 0 10 4.5 10 10S17.5 22 12 22 2 17.5 2 12 6.5 2 12 2Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M8.2 12a3.8 3.8 0 1 0 3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M12 8.2a3.8 3.8 0 1 1-3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>DetergentWise</strong>
+          <span class="brand__sub">Laundry &amp; Cleaning Ingredients</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__item nav__item--hasmenu" type="button">
+          Find detergents &amp; ingredients
+          <span class="caret" aria-hidden="true">▾</span>
+        </button>
+        <a class="nav__item" href="#">How scores work</a>
+        <a class="nav__item" href="#">Experts</a>
+        <a class="nav__item" href="#">Verified Safer Picks</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="#">Get updates</a>
+        <a class="btn btn--dark" href="#">Support</a>
+
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile" id="mobileNav" hidden>
+      <div class="container mobile__inner">
+        <a class="mobile__link" href="#">Find detergents &amp; ingredients</a>
+        <a class="mobile__link" href="#">How scores work</a>
+        <a class="mobile__link" href="#">Experts</a>
+        <a class="mobile__link" href="#">Verified Safer Picks</a>
+        <div class="mobile__cta">
+          <a class="btn btn--ghost" href="#">Get updates</a>
+          <a class="btn btn--dark" href="#">Support</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Your guide to safer laundry detergents</h1>
+
+        <form class="search" role="search" aria-label="Search detergents and ingredients">
+          <label class="sr-only" for="q">Search</label>
+          <input
+            id="q"
+            name="q"
+            type="search"
+            placeholder="Search for an ingredient, brand, or product"
+            autocomplete="off"
+          />
+          <button type="submit" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm11 3-6-6"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+
+        <section class="stats" aria-label="Site statistics">
+          <div class="stat">
+            <div class="stat__value">82,410</div>
+            <div class="stat__label">Products</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">3,120</div>
+            <div class="stat__label">Brands</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">1,047</div>
+            <div class="stat__label">Safer Picks</div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Decorative panel -->
+      <div class="hero__art" aria-hidden="true">
+        <div class="bubble"></div>
+        <div class="grain"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> DetergentWise. Educational information only — not medical advice.</p>
+      <div class="footer__links">
+        <a href="#">Methodology</a>
+        <a href="#">Data sources</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
